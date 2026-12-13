@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brine &amp; Bloom — The Sunken Conservatory</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #04141c; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Brine and Bloom, a roguelike deckbuilder. Pick a diver, climb the branching map of the Sunken Conservatory, play cards from your hand with energy, read enemy intents, collect relics, and defeat the Drowned Curator."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
